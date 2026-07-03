@@ -1,0 +1,56 @@
+[
+  {
+    "cpf_paciente": "12345678910",
+    "nome_paciente": "Roger ",
+    "fila_id": 2,
+    "medico": "Dra. Ana (Dermatologista)"
+  },
+  {
+    "cpf_paciente": "63475688934",
+    "nome_paciente": "Jo∆o Lourenáo",
+    "fila_id": 1,
+    "medico": "Dr. Carlos (Cardiologista)"
+  },
+  {
+    "cpf_paciente": "63475688934",
+    "nome_paciente": "Jo∆o Lourenáo",
+    "fila_id": 2,
+    "medico": "Dra. Ana (Dermatologista)"
+  },
+  {
+    "cpf_paciente": "92463624458",
+    "nome_paciente": "Ana Laryssa",
+    "fila_id": 3,
+    "medico": "Dr. Marcos (Pediatra)"
+  },
+  {
+    "cpf_paciente": "92463624458",
+    "nome_paciente": "Ana Laryssa",
+    "fila_id": 2,
+    "medico": "Dra. Ana (Dermatologista)"
+  },
+  {
+    "cpf_paciente": "74892845508",
+    "nome_paciente": "Luciano ",
+    "fila_id": 3,
+    "medico": "Dr. Marcos (Pediatra)"
+  },
+  {
+    "cpf_paciente": "74892845508",
+    "nome_paciente": "Luciano ",
+    "fila_id": 2,
+    "medico": "Dra. Ana (Dermatologista)"
+  },
+  {
+    "cpf_paciente": "63183542209",
+    "nome_paciente": "Henry",
+    "fila_id": 3,
+    "medico": "Dr. Marcos (Pediatra)"
+  },
+  {
+    "cpf_paciente": "63183542209",
+    "nome_paciente": "Henry",
+    "fila_id": 2,
+    "medico": "Dra. Ana (Dermatologista)"
+  }
+]
